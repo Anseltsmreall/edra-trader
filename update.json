@@ -1,7 +1,7 @@
 {
-    "changelog": "Kotak peringatan pada kartu Full Auto dihapus. Label pilihan strategi Aturan Babuku diganti Default (maks. 2 NAIK + 2 TURUN per hari UTC, reset 07:00 WIB); Terus Trade tetap tanpa cap harian.",
-    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.10/EDRA-Trader.apk",
-    "sha256": "56297848975a98bcb31d586c48db0df6fbb88985013fdc86d3fe970f9c04553d",
-    "versionCode": 21,
-    "versionName": "2.10"
+    "changelog": "Tampilan Riwayat baru: ringkasan winrate, PnL paper, menang/kalah, filter Semua/Paper/Live/Menang/Kalah; bet live API tercatat dan bisa disaring filter Live. Menu Atur ringkas berkelompok bisa dilipat: Strategi, Full Auto API, Kontrol Live, Alarm, Tentang, Log terakhir.",
+    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.11/EDRA-Trader.apk",
+    "sha256": "e09e6434de7c6d07f35398f45f0a678e55edc15539c407513011baad41db1ee8",
+    "versionCode": 22,
+    "versionName": "2.11"
 }

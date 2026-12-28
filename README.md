@@ -10,6 +10,19 @@ Versi terbaru tersedia di halaman Releases.
 
 Bukan nasihat keuangan. Trading dan prediction market berisiko kehilangan modal. Hasil backtest dan paper trading tidak menjamin hasil live. Lakukan riset sendiri (DYOR) dan tanggung risiko keputusan Anda.
 
+## Versi 2.11
+
+Tampilan Riwayat baru: kartu ringkasan winrate, PnL paper, dan
+jumlah menang/kalah dari riwayat paper + live yang tercatat
+aplikasi, dengan filter Semua, Paper, Live, Menang, dan Kalah.
+Setiap baris berlabel Paper/Live, arah, jam WIB, dan PnL; garis
+hijau menang, merah kalah, kuning berjalan. Bet live yang
+dieksekusi lewat API aplikasi tercatat di riwayat dan bisa disaring
+lewat filter Live; klik manual Chrome tidak diklaim tercatat. Menu
+Atur ringkas berkelompok bisa dibuka/dilipat: Strategi (Default
+terkunci), Full Auto API, Kontrol Live, Alarm, Tentang, dan Log
+terakhir. Semua kontrol lama tetap ada.
+
 ## Versi 2.10
 
 Kotak peringatan pada kartu Full Auto dihapus tanpa teks pengganti;
