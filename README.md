@@ -10,6 +10,16 @@ Versi terbaru tersedia di halaman Releases.
 
 Bukan nasihat keuangan. Trading dan prediction market berisiko kehilangan modal. Hasil backtest dan paper trading tidak menjamin hasil live. Lakukan riset sendiri (DYOR) dan tanggung risiko keputusan Anda.
 
+## Versi 2.9
+
+Ceklist tampilan: tombol Screenshot + Watermark dihapus dari Grafik
+dan Atur; watermark kecil nama aplikasi + tanggal + waktu WIB tetap
+selalu terlihat di layar sehingga screenshot sistem tetap
+berwatermark. Kartu Log terakhir diperkecil (maksimal 3 baris log
+terakhir, teks dan padding lebih rapat). Teks aturan EDRA di menu
+Atur dihapus, teks aturan Babuku diringkas mengikuti pilihan aktif,
+dan teks isi langsung di aplikasi pada kartu Full Auto dihapus.
+
 ## Versi 2.8
 
 Deteksi update otomatis: aplikasi mengecek versi terbaru di latar

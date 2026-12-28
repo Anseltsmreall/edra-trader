@@ -1,7 +1,7 @@
 {
-    "changelog": "Deteksi update otomatis: aplikasi mengecek versi terbaru di latar belakang paling sering sekali per 6 jam. Bila ada versi lebih baru, popup \"Perlu update ke versi terbaru\" muncul di Beranda dengan tombol UNDUH dan INGATKAN NANTI (tunda 24 jam untuk versi itu; versi lebih baru tetap ditampilkan). Tombol UNDUH memakai unduh & install dalam aplikasi dengan verifikasi SHA-256 sebelum install. Bila sudah versi terbaru atau cek gagal/offline, tidak ada popup.",
-    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.8/EDRA-Trader.apk",
-    "sha256": "27d63b95b3a364cd83b196785985edb6034e85ad1c49758a76b341fd6ba78236",
-    "versionCode": 19,
-    "versionName": "2.8"
+    "changelog": "Ceklist tampilan: tombol Screenshot + Watermark dihapus dari Grafik dan Atur (watermark kecil di layar tetap untuk screenshot sistem), kartu Log terakhir diperkecil (maksimal 3 baris terakhir), teks aturan EDRA di menu Atur dihapus, teks aturan Babuku diringkas, dan teks isi langsung di aplikasi pada kartu Full Auto dihapus.",
+    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.9/EDRA-Trader.apk",
+    "sha256": "36bea960fd5a465458ffbb6ec8218d36e2ac2b97106dbb0f253d3009d4bdd155",
+    "versionCode": 20,
+    "versionName": "2.9"
 }
