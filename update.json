@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "2.3",
-  "changelog": "Mode PAPER/LIVE di paling atas Beranda, countdown candle di Grafik, indikator merah/hijau di Riwayat, Tentang aplikasi, disclaimer DYOR, cek update, dan deteksi aplikasi resmi/modifikasi.",
-  "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.3/EDRA-Trader.apk",
-  "sha256": "f9ebdbaed81d6b74684ae004d57bbb39133982abd269ade2109c782abfff6474"
+  "changelog": "History Predict 5 menit 20 candle terakhir hijau (Naik) / merah (Turun) / abu-abu (sama) di Grafik dan Beranda, watermark nama aplikasi + tanggal + waktu WIB selalu terlihat di layar, dan tombol Screenshot + Watermark menyimpan gambar berwatermark besar ke galeri Pictures/EDRA Trader.",
+  "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.4/EDRA-Trader.apk",
+  "sha256": "39785cedf3031ee28b2b827c69858c699a45d671ba03f9fbebe9f75823c35c75",
+  "versionCode": 15,
+  "versionName": "2.4"
 }
