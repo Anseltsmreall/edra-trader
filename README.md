@@ -10,6 +10,14 @@ Versi terbaru tersedia di halaman Releases.
 
 Bukan nasihat keuangan. Trading dan prediction market berisiko kehilangan modal. Hasil backtest dan paper trading tidak menjamin hasil live. Lakukan riset sendiri (DYOR) dan tanggung risiko keputusan Anda.
 
+## Versi 2.7
+
+Perbaikan unduh update dalam aplikasi: pengalihan asset GitHub
+(release-assets.githubusercontent.com) kini diizinkan, jadi tombol
+UNDUH & INSTALL tidak lagi terblokir saat GitHub mengalihkan
+unduhan. Host lain tetap diblokir, HTTP/userinfo/port aneh tetap
+ditolak, dan SHA-256 tetap diverifikasi sebelum install.
+
 ## Versi 2.6
 
 Kartu History Predict 5 menit kini hanya di tab Grafik, tidak double

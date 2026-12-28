@@ -1,1 +1,7 @@
-{"changelog": "Kartu History Predict 5 menit kini hanya di tab Grafik, tidak double di Beranda. Isi lengkapnya tetap sama: 20 candle terakhir yang sudah tutup (hijau = Naik, merah = Turun, abu-abu = sama), jam candle WIB, legenda, hitungan hijau/merah, dan candle berjalan ditandai terpisah.", "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.6/EDRA-Trader.apk", "sha256": "f0d5bc8f0d08e3cfdb591e8e87d533825d3620e6cbe5f96eb63f4cfa47476e92", "versionCode": 17, "versionName": "2.6"}
+{
+  "changelog": "Perbaikan unduh update dalam aplikasi: pengalihan asset GitHub (release-assets.githubusercontent.com) kini diizinkan, jadi tombol UNDUH & INSTALL tidak lagi terblokir saat GitHub mengalihkan unduhan. Host lain tetap diblokir dan SHA-256 tetap diverifikasi sebelum install.",
+  "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.7/EDRA-Trader.apk",
+  "sha256": "08e16da216d9ebf17986ac19f771e3d9d9c9baa192008735287969c9073e6e4c",
+  "versionCode": 18,
+  "versionName": "2.7"
+}
