@@ -1,7 +1,7 @@
 {
-  "changelog": "Perbaikan unduh update dalam aplikasi: pengalihan asset GitHub (release-assets.githubusercontent.com) kini diizinkan, jadi tombol UNDUH & INSTALL tidak lagi terblokir saat GitHub mengalihkan unduhan. Host lain tetap diblokir dan SHA-256 tetap diverifikasi sebelum install.",
-  "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.7/EDRA-Trader.apk",
-  "sha256": "08e16da216d9ebf17986ac19f771e3d9d9c9baa192008735287969c9073e6e4c",
-  "versionCode": 18,
-  "versionName": "2.7"
+    "changelog": "Deteksi update otomatis: aplikasi mengecek versi terbaru di latar belakang paling sering sekali per 6 jam. Bila ada versi lebih baru, popup \"Perlu update ke versi terbaru\" muncul di Beranda dengan tombol UNDUH dan INGATKAN NANTI (tunda 24 jam untuk versi itu; versi lebih baru tetap ditampilkan). Tombol UNDUH memakai unduh & install dalam aplikasi dengan verifikasi SHA-256 sebelum install. Bila sudah versi terbaru atau cek gagal/offline, tidak ada popup.",
+    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.8/EDRA-Trader.apk",
+    "sha256": "27d63b95b3a364cd83b196785985edb6034e85ad1c49758a76b341fd6ba78236",
+    "versionCode": 19,
+    "versionName": "2.8"
 }

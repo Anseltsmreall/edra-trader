@@ -10,6 +10,17 @@ Versi terbaru tersedia di halaman Releases.
 
 Bukan nasihat keuangan. Trading dan prediction market berisiko kehilangan modal. Hasil backtest dan paper trading tidak menjamin hasil live. Lakukan riset sendiri (DYOR) dan tanggung risiko keputusan Anda.
 
+## Versi 2.8
+
+Deteksi update otomatis: aplikasi mengecek versi terbaru di latar
+belakang saat dibuka/kembali ke Beranda, paling sering sekali per
+6 jam. Bila ada versi lebih baru, popup "Perlu update ke versi
+terbaru" muncul di Beranda dengan tombol UNDUH dan INGATKAN NANTI.
+INGATKAN NANTI menunda popup versi itu selama 24 jam; versi yang
+lebih baru tetap ditampilkan. Tombol UNDUH memakai unduh & install
+dalam aplikasi dengan verifikasi SHA-256 sebelum install. Bila sudah
+versi terbaru atau cek gagal/offline, tidak ada popup.
+
 ## Versi 2.7
 
 Perbaikan unduh update dalam aplikasi: pengalihan asset GitHub
