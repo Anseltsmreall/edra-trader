@@ -10,6 +10,18 @@ Versi terbaru tersedia di halaman Releases.
 
 Bukan nasihat keuangan. Trading dan prediction market berisiko kehilangan modal. Hasil backtest dan paper trading tidak menjamin hasil live. Lakukan riset sendiri (DYOR) dan tanggung risiko keputusan Anda.
 
+## Versi 2.5
+
+Update bisa diunduh langsung di dalam aplikasi: tombol
+UNDUH & INSTALL di dialog cek update mengunduh APK dengan progres
+persen dan MB (bisa dibatalkan), memverifikasi SHA-256 file terhadap
+manifest sebelum install (tidak cocok = file dihapus, install
+dibatalkan), lalu membuka installer Android langsung tanpa browser.
+Android tetap mewajibkan pengguna menekan Install/Update di installer
+sistem dan memberi izin "Install aplikasi tidak dikenal" untuk
+EDRA Trader bila belum; install diam-diam tidak bisa untuk aplikasi
+biasa. Tidak ada unduhan/install tanpa pengguna menekan tombolnya.
+
 ## Versi 2.4
 
 History Predict 5 menit (20 candle terakhir yang sudah tutup: hijau =

@@ -1,7 +1,1 @@
-{
-  "changelog": "History Predict 5 menit 20 candle terakhir hijau (Naik) / merah (Turun) / abu-abu (sama) di Grafik dan Beranda, watermark nama aplikasi + tanggal + waktu WIB selalu terlihat di layar, dan tombol Screenshot + Watermark menyimpan gambar berwatermark besar ke galeri Pictures/EDRA Trader.",
-  "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.4/EDRA-Trader.apk",
-  "sha256": "39785cedf3031ee28b2b827c69858c699a45d671ba03f9fbebe9f75823c35c75",
-  "versionCode": 15,
-  "versionName": "2.4"
-}
+{"changelog":"Update bisa diunduh langsung di dalam aplikasi lewat tombol UNDUH & INSTALL (progres persen dan MB, bisa dibatalkan), file diverifikasi SHA-256 sebelum install, lalu installer Android dibuka langsung tanpa browser. Android tetap mewajibkan konfirmasi Install/Update di installer sistem dan izin Install aplikasi tidak dikenal bila belum.","downloadUrl":"https://github.com/Anseltsmreall/edra-trader/releases/download/v2.5/EDRA-Trader.apk","sha256":"e8b78ee971fd9b57baceafb766484eb239e3e484dccba6e8540d20f8808bb0d0","versionCode":16,"versionName":"2.5"}
