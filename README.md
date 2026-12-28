@@ -10,6 +10,13 @@ Versi terbaru tersedia di halaman Releases.
 
 Bukan nasihat keuangan. Trading dan prediction market berisiko kehilangan modal. Hasil backtest dan paper trading tidak menjamin hasil live. Lakukan riset sendiri (DYOR) dan tanggung risiko keputusan Anda.
 
+## Versi 2.10
+
+Kotak peringatan pada kartu Full Auto dihapus tanpa teks pengganti;
+form API key/secret/wallet dan tombol-tombol tetap ada. Label pilihan
+strategi "Aturan Babuku" diganti "Default" (maks. 2 NAIK + 2 TURUN
+per hari UTC, reset 07:00 WIB); "Terus Trade" tetap tanpa cap harian.
+
 ## Versi 2.9
 
 Ceklist tampilan: tombol Screenshot + Watermark dihapus dari Grafik

@@ -1,7 +1,7 @@
 {
-    "changelog": "Ceklist tampilan: tombol Screenshot + Watermark dihapus dari Grafik dan Atur (watermark kecil di layar tetap untuk screenshot sistem), kartu Log terakhir diperkecil (maksimal 3 baris terakhir), teks aturan EDRA di menu Atur dihapus, teks aturan Babuku diringkas, dan teks isi langsung di aplikasi pada kartu Full Auto dihapus.",
-    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.9/EDRA-Trader.apk",
-    "sha256": "36bea960fd5a465458ffbb6ec8218d36e2ac2b97106dbb0f253d3009d4bdd155",
-    "versionCode": 20,
-    "versionName": "2.9"
+    "changelog": "Kotak peringatan pada kartu Full Auto dihapus. Label pilihan strategi Aturan Babuku diganti Default (maks. 2 NAIK + 2 TURUN per hari UTC, reset 07:00 WIB); Terus Trade tetap tanpa cap harian.",
+    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.10/EDRA-Trader.apk",
+    "sha256": "56297848975a98bcb31d586c48db0df6fbb88985013fdc86d3fe970f9c04553d",
+    "versionCode": 21,
+    "versionName": "2.10"
 }
