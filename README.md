@@ -10,6 +10,13 @@ Versi terbaru tersedia di halaman Releases.
 
 Bukan nasihat keuangan. Trading dan prediction market berisiko kehilangan modal. Hasil backtest dan paper trading tidak menjamin hasil live. Lakukan riset sendiri (DYOR) dan tanggung risiko keputusan Anda.
 
+## Versi 2.6
+
+Kartu History Predict 5 menit kini hanya di tab Grafik, tidak double
+di Beranda. Isi lengkapnya tetap sama: 20 candle terakhir yang sudah
+tutup (hijau = Naik, merah = Turun, abu-abu = sama), jam candle WIB,
+legenda, hitungan hijau/merah, dan candle berjalan ditandai terpisah.
+
 ## Versi 2.5
 
 Update bisa diunduh langsung di dalam aplikasi: tombol
