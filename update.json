@@ -1,7 +1,7 @@
 {
-    "changelog": "Kalender PnL baru di tab Riwayat: kalender bulan berjalan bisa pindah bulan, PnL tiap tanggal hijau/merah menurut waktu WIB, tanda hari ini dan bet berjalan, filter Semua/Paper/Live, ringkasan bulan (PnL paper/live/total, menang-kalah, winrate, hari hijau/merah, hari terbaik/terburuk), dan detail lengkap tiap tanggal berisi jumlah bet, menang/kalah/berjalan, winrate, PnL paper/live/total, bet terbaik/terburuk, rentetan terpanjang, dan daftar bet hari itu. Data hanya dari riwayat paper + live tercatat aplikasi. Strategi, live, API, dan kunci aplikasi tidak diubah.",
-    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.15/EDRA-Trader.apk",
-    "sha256": "55d46c40d3791602807d1cdbb7e9501ef95f739b87499069814d99f5443758fd",
-    "versionCode": 26,
-    "versionName": "2.15"
+    "changelog": "Kalender PnL diperbaiki menjadi Kalender PnL Live: hanya menghitung PnL bet LIVE tercatat. Sel tanggal, warna, ringkasan bulan, detail tanggal, menang/kalah, winrate, dan hari terbaik/terburuk semuanya live saja; paper tidak ikut angka kalender. Filter Semua/Paper/Live di kalender dihapus. Riwayat di luar kalender tetap paper + live dengan filter seperti sebelumnya. Strategi, live, API, dan kunci aplikasi tidak diubah.",
+    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.16/EDRA-Trader.apk",
+    "sha256": "71503edd5a9947e9012dc57056589bf8aff5d911ce3ed1493035d5445fbc408c",
+    "versionCode": 27,
+    "versionName": "2.16"
 }
