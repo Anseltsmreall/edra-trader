@@ -34,9 +34,13 @@ Versi terbaru tersedia di halaman Releases.
 
 Bukan nasihat keuangan. Trading dan prediction market berisiko kehilangan modal. Hasil backtest dan paper trading tidak menjamin hasil live. Lakukan riset sendiri (DYOR) dan tanggung risiko keputusan Anda.
 
+## Versi 2.25
+
+Mode Server kini bisa langsung tanpa VPN: alamat server bawaan memakai HTTPS publik terenkripsi, aplikasi Tailscale tidak perlu dinyalakan. Token server tetap wajib. Strategi, guard, dan order tidak berubah.
+
 ## Versi 2.24
 
-Perbaikan Mode Server: koneksi HTTP ke server EDRA lewat alamat Tailscale 100.100.91.114 kini diizinkan khusus alamat itu dan localhost, jadi cek status server tidak lagi gagal cleartext. Host lain tetap wajib HTTPS. Strategi, guard, dan order tidak berubah.
+Perbaikan Mode Server: koneksi HTTP ke server EDRA lewat alamat jaringan pribadi kini diizinkan khusus alamat itu dan localhost, jadi cek status server tidak lagi gagal cleartext. Host lain tetap wajib HTTPS. Strategi, guard, dan order tidak berubah.
 
 ## Versi 2.23
 

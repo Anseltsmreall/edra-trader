@@ -1,7 +1,7 @@
 {
-    "changelog": "Perbaikan Mode Server: koneksi HTTP ke server EDRA lewat alamat Tailscale 100.100.91.114 kini diizinkan khusus alamat itu dan localhost, jadi cek status server tidak lagi gagal cleartext. Host lain tetap wajib HTTPS. Strategi, guard, dan order tidak berubah.",
-    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.24/EDRA-Trader.apk",
-    "sha256": "7ef4661a1204581a90b533f8de26446dcc61c5bfb1c4e3bab0661bcedfc5c07e",
-    "versionCode": 35,
-    "versionName": "2.24"
+    "changelog": "Mode Server kini bisa langsung tanpa VPN: alamat server bawaan memakai HTTPS publik terenkripsi, aplikasi Tailscale tidak perlu dinyalakan. Token server tetap wajib. Strategi, guard, dan order tidak berubah.",
+    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.25/EDRA-Trader.apk",
+    "sha256": "e4da48de159dc63d91f21fec7c6f22b91c0f9c75ce79767181cccf77ef76e7f3",
+    "versionCode": 36,
+    "versionName": "2.25"
 }
