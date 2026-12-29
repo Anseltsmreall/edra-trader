@@ -34,6 +34,10 @@ Versi terbaru tersedia di halaman Releases.
 
 Bukan nasihat keuangan. Trading dan prediction market berisiko kehilangan modal. Hasil backtest dan paper trading tidak menjamin hasil live. Lakukan riset sendiri (DYOR) dan tanggung risiko keputusan Anda.
 
+## Versi 2.20
+
+Cooldown t+13 kembali menjadi pengaman bawaan tetap: saklar Cooldown di Atur > Strategi dihapus dan cooldown selalu berlaku untuk paper dan live; pengaturan lama diabaikan. Koreksi PnL live: semua bet live yang fill-nya belum terverifikasi Binance, termasuk yang sudah settle, diverifikasi ulang ke riwayat order Binance; yang terbukti gagal fill ditandai GAGAL dan dikeluarkan dari hitungan bet/PnL/kalender, yang belum pasti ditandai BELUM TERVERIFIKASI dan tidak dihitung sampai pasti. PnL live dihitung dari data order/history Binance (share dan USDT terisi nyata) dengan label sumber di Beranda. Riwayat Order Binance baru di tab Riwayat dengan tombol refresh, hanya dibaca tanpa menampilkan kredensial.
+
 ## Versi 2.19
 
 Cooldown t+13 sekarang bisa diaktifkan/dinonaktifkan di Atur > Strategi, default tetap aktif. Bila dinonaktifkan, sinyal berikutnya boleh langsung candle berikutnya yang memenuhi syarat (paper dan live); satu bet berjalan, anti-dobel per candle, jeda 24 candle setelah 2 kalah searah, cap Default, dan guard API/share maks 0,52 tetap berlaku. Status cooldown tampil di label strategi Beranda dan Atur. Cek update diperbaiki agar tidak membaca manifest lama dari cache.
