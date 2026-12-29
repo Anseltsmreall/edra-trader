@@ -1,7 +1,7 @@
 {
-    "changelog": "Kalender PnL diperbaiki menjadi Kalender PnL Live: hanya menghitung PnL bet LIVE tercatat. Sel tanggal, warna, ringkasan bulan, detail tanggal, menang/kalah, winrate, dan hari terbaik/terburuk semuanya live saja; paper tidak ikut angka kalender. Filter Semua/Paper/Live di kalender dihapus. Riwayat di luar kalender tetap paper + live dengan filter seperti sebelumnya. Strategi, live, API, dan kunci aplikasi tidak diubah.",
-    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.16/EDRA-Trader.apk",
-    "sha256": "71503edd5a9947e9012dc57056589bf8aff5d911ce3ed1493035d5445fbc408c",
-    "versionCode": 27,
-    "versionName": "2.16"
+    "changelog": "Sinyal saat mode LIVE tidak lagi tercatat sebagai paper di Riwayat: hanya bet live yang tampil, paper lama tetap ada, aturan cooldown/cap/jeda tetap sama. Notifikasi hasil bet live baru: terpasang (arah, stake, share, jam target WIB), menang/kalah (share dan PnL), dan tidak terpasang bila order API gagal. Paper tidak memicu notifikasi ini; alarm sinyal tetap.",
+    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.17/EDRA-Trader.apk",
+    "sha256": "da47bd9d26c1dfabb2bd4a7252cc709082a84e9453b1ad0825271bad7f240a4e",
+    "versionCode": 28,
+    "versionName": "2.17"
 }

@@ -34,6 +34,10 @@ Versi terbaru tersedia di halaman Releases.
 
 Bukan nasihat keuangan. Trading dan prediction market berisiko kehilangan modal. Hasil backtest dan paper trading tidak menjamin hasil live. Lakukan riset sendiri (DYOR) dan tanggung risiko keputusan Anda.
 
+## Versi 2.17
+
+Sinyal saat mode LIVE tidak lagi tercatat sebagai paper di Riwayat: hanya bet live yang tampil, paper lama tetap ada, aturan cooldown/cap/jeda tetap sama. Notifikasi hasil bet live baru: terpasang (arah, stake, share, jam target WIB), menang/kalah (share dan PnL), dan tidak terpasang bila order API gagal. Paper tidak memicu notifikasi ini; alarm sinyal tetap.
+
 ## Versi 2.16
 
 Kalender PnL diperbaiki menjadi Kalender PnL Live: hanya menghitung PnL bet LIVE tercatat. Sel tanggal, warna, ringkasan bulan, detail tanggal, menang/kalah, winrate, dan hari terbaik/terburuk semuanya live saja; paper tidak ikut angka kalender. Filter Semua/Paper/Live di kalender dihapus. Riwayat di luar kalender tetap paper + live dengan filter seperti sebelumnya. Strategi, live, API, dan kunci aplikasi tidak diubah.
