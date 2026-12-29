@@ -34,6 +34,10 @@ Versi terbaru tersedia di halaman Releases.
 
 Bukan nasihat keuangan. Trading dan prediction market berisiko kehilangan modal. Hasil backtest dan paper trading tidak menjamin hasil live. Lakukan riset sendiri (DYOR) dan tanggung risiko keputusan Anda.
 
+## Versi 2.26
+
+Notifikasi margin live server: saat Mode Server aktif, aplikasi berkala memeriksa riwayat server dan memberi notifikasi margin live terpasang serta menang/kalah (arah, share, PnL) sama seperti mode HP, sekali per margin. Riwayat lama saat pertama aktif tidak dinotifikasi. Strategi, guard, dan order tidak berubah.
+
 ## Versi 2.25
 
 Mode Server kini bisa langsung tanpa VPN: alamat server bawaan memakai HTTPS publik terenkripsi, aplikasi Tailscale tidak perlu dinyalakan. Token server tetap wajib. Strategi, guard, dan order tidak berubah.
