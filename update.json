@@ -1,7 +1,7 @@
 {
-    "changelog": "Tampilan Riwayat baru: ringkasan winrate, PnL paper, menang/kalah, filter Semua/Paper/Live/Menang/Kalah; bet live API tercatat dan bisa disaring filter Live. Menu Atur ringkas berkelompok bisa dilipat: Strategi, Full Auto API, Kontrol Live, Alarm, Tentang, Log terakhir.",
-    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.11/EDRA-Trader.apk",
-    "sha256": "e09e6434de7c6d07f35398f45f0a678e55edc15539c407513011baad41db1ee8",
-    "versionCode": 22,
-    "versionName": "2.11"
+    "changelog": "Menu Kontrol Live dihapus dari Atur, tombol Buka Binance Predict di Beranda dihapus, dan aturan maksimal 10 bet per seri dihapus. Live mengikuti sinyal EDRA selama mode LIVE/API full auto menyala, stake tetap 1 USDT dan pengaman API lain tetap berlaku. Warna watermark di layar diganti kuning.",
+    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.12/EDRA-Trader.apk",
+    "sha256": "7d74c064642bd10a5a024d77ee85c0ea96e99dca560f8d1e6a24b588cff090d5",
+    "versionCode": 23,
+    "versionName": "2.12"
 }

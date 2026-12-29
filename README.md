@@ -10,6 +10,14 @@ Versi terbaru tersedia di halaman Releases.
 
 Bukan nasihat keuangan. Trading dan prediction market berisiko kehilangan modal. Hasil backtest dan paper trading tidak menjamin hasil live. Lakukan riset sendiri (DYOR) dan tanggung risiko keputusan Anda.
 
+## Versi 2.12
+
+Menu Kontrol Live dihapus dari Atur, tombol Buka Binance Predict di
+Beranda dihapus, dan aturan maksimal 10 bet per seri dihapus. Live
+mengikuti sinyal EDRA selama mode LIVE/API full auto menyala, stake
+tetap 1 USDT dan pengaman API lain tetap berlaku. Warna watermark
+di layar diganti kuning.
+
 ## Versi 2.11
 
 Tampilan Riwayat baru: kartu ringkasan winrate, PnL paper, dan
