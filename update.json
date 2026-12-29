@@ -1,7 +1,1 @@
-{
-    "changelog": "Perbaikan penting: bet live hanya dicatat dan dinotifikasi terpasang bila fill order terkonfirmasi di Binance. Order gagal fill ditandai GAGAL, tidak dihitung berjalan/PnL, dan tidak mematikan API full auto. Order yang statusnya belum pasti ditandai BELUM TERVERIFIKASI, tidak dihitung, tidak di-settle, dan diverifikasi ulang berkala.",
-    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.18/EDRA-Trader.apk",
-    "sha256": "e23835ec1f1d4bd73ad9fbfc861ac03488676023bc1b3a873189d23ffd968c42",
-    "versionCode": 29,
-    "versionName": "2.18"
-}
+{"changelog":"Cooldown t+13 sekarang bisa diaktifkan/dinonaktifkan di Atur > Strategi, default tetap aktif. Bila dinonaktifkan, sinyal berikutnya boleh langsung candle berikutnya yang memenuhi syarat (paper dan live); satu bet berjalan, anti-dobel per candle, jeda 24 candle setelah 2 kalah searah, cap Default, dan guard API/share maks 0,52 tetap berlaku. Status cooldown tampil di label strategi Beranda dan Atur. Cek update diperbaiki agar tidak membaca manifest lama dari cache.","downloadUrl":"https://github.com/Anseltsmreall/edra-trader/releases/download/v2.19/EDRA-Trader.apk","sha256":"7a99a4eb7bf1c60ab26ccc9b7372a4b3c62440c256f5585a7055f16edd7ed170","versionCode":30,"versionName":"2.19"}
