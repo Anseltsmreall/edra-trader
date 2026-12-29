@@ -1,7 +1,7 @@
 {
-    "changelog": "Mode Server VPS baru di Atur > Mode Server: dua mode HP atau Server, hanya satu aktif memasang margin agar tidak dobel. Mode HP seperti sebelumnya. Mode Server aplikasi hanya memantau status/riwayat server dan mengirim pengaturan; server VPS memantau sinyal dan memasang margin terus walau HP mati atau tidak ada internet, strategi dan guard sama. Alamat server dan token diisi di Atur > Mode Server. API key server diisi pemilik sendiri; live server awalnya mati (paper) sampai dinyalakan manual sesudah tes koneksi lolos.",
-    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.23/EDRA-Trader.apk",
-    "sha256": "5e5845f3004a93725a330e7c12a9f9a443674d5d09d9b97b782be47720a3fcaa",
-    "versionCode": 34,
-    "versionName": "2.23"
+    "changelog": "Perbaikan Mode Server: koneksi HTTP ke server EDRA lewat alamat Tailscale 100.100.91.114 kini diizinkan khusus alamat itu dan localhost, jadi cek status server tidak lagi gagal cleartext. Host lain tetap wajib HTTPS. Strategi, guard, dan order tidak berubah.",
+    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.24/EDRA-Trader.apk",
+    "sha256": "7ef4661a1204581a90b533f8de26446dcc61c5bfb1c4e3bab0661bcedfc5c07e",
+    "versionCode": 35,
+    "versionName": "2.24"
 }

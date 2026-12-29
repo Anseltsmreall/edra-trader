@@ -34,6 +34,10 @@ Versi terbaru tersedia di halaman Releases.
 
 Bukan nasihat keuangan. Trading dan prediction market berisiko kehilangan modal. Hasil backtest dan paper trading tidak menjamin hasil live. Lakukan riset sendiri (DYOR) dan tanggung risiko keputusan Anda.
 
+## Versi 2.24
+
+Perbaikan Mode Server: koneksi HTTP ke server EDRA lewat alamat Tailscale 100.100.91.114 kini diizinkan khusus alamat itu dan localhost, jadi cek status server tidak lagi gagal cleartext. Host lain tetap wajib HTTPS. Strategi, guard, dan order tidak berubah.
+
 ## Versi 2.23
 
 Mode Server VPS baru di Atur > Mode Server: dua mode HP atau Server, hanya satu aktif memasang margin agar tidak dobel. Mode HP seperti sebelumnya. Mode Server aplikasi hanya memantau status/riwayat server dan mengirim pengaturan; server VPS memantau sinyal dan memasang margin terus walau HP mati atau tidak ada internet, strategi dan guard sama. Alamat server dan token diisi di Atur > Mode Server. API key server diisi pemilik sendiri; live server awalnya mati (paper) sampai dinyalakan manual sesudah tes koneksi lolos.
