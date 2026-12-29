@@ -34,6 +34,10 @@ Versi terbaru tersedia di halaman Releases.
 
 Bukan nasihat keuangan. Trading dan prediction market berisiko kehilangan modal. Hasil backtest dan paper trading tidak menjamin hasil live. Lakukan riset sendiri (DYOR) dan tanggung risiko keputusan Anda.
 
+## Versi 2.15
+
+Kalender PnL baru di tab Riwayat: kalender bulan berjalan bisa pindah bulan, PnL tiap tanggal hijau/merah menurut waktu WIB, tanda hari ini dan bet berjalan, filter Semua/Paper/Live, ringkasan bulan (PnL paper/live/total, menang-kalah, winrate, hari hijau/merah, hari terbaik/terburuk), dan detail lengkap tiap tanggal berisi jumlah bet, menang/kalah/berjalan, winrate, PnL paper/live/total, bet terbaik/terburuk, rentetan terpanjang, dan daftar bet hari itu. Data hanya dari riwayat paper + live tercatat aplikasi. Strategi, live, API, dan kunci aplikasi tidak diubah.
+
 ## Versi 2.14
 
 Panduan install & update ditambahkan di Atur > Tentang, termasuk langkah menghadapi peringatan Play Protect "Aplikasi berbahaya" saat install di luar Play Store: ketuk Detail selengkapnya lalu Tetap install bila tersedia, jangan matikan Play Protect permanen. Ringkasannya juga tampil di dialog update. Strategi, live, API, dan kunci aplikasi tidak diubah.
