@@ -1,7 +1,7 @@
 {
-    "changelog": "Sinyal saat mode LIVE tidak lagi tercatat sebagai paper di Riwayat: hanya bet live yang tampil, paper lama tetap ada, aturan cooldown/cap/jeda tetap sama. Notifikasi hasil bet live baru: terpasang (arah, stake, share, jam target WIB), menang/kalah (share dan PnL), dan tidak terpasang bila order API gagal. Paper tidak memicu notifikasi ini; alarm sinyal tetap.",
-    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.17/EDRA-Trader.apk",
-    "sha256": "da47bd9d26c1dfabb2bd4a7252cc709082a84e9453b1ad0825271bad7f240a4e",
-    "versionCode": 28,
-    "versionName": "2.17"
+    "changelog": "Perbaikan penting: bet live hanya dicatat dan dinotifikasi terpasang bila fill order terkonfirmasi di Binance. Order gagal fill ditandai GAGAL, tidak dihitung berjalan/PnL, dan tidak mematikan API full auto. Order yang statusnya belum pasti ditandai BELUM TERVERIFIKASI, tidak dihitung, tidak di-settle, dan diverifikasi ulang berkala.",
+    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.18/EDRA-Trader.apk",
+    "sha256": "e23835ec1f1d4bd73ad9fbfc861ac03488676023bc1b3a873189d23ffd968c42",
+    "versionCode": 29,
+    "versionName": "2.18"
 }

@@ -34,6 +34,10 @@ Versi terbaru tersedia di halaman Releases.
 
 Bukan nasihat keuangan. Trading dan prediction market berisiko kehilangan modal. Hasil backtest dan paper trading tidak menjamin hasil live. Lakukan riset sendiri (DYOR) dan tanggung risiko keputusan Anda.
 
+## Versi 2.18
+
+Perbaikan penting: bet live hanya dicatat dan dinotifikasi terpasang bila fill order terkonfirmasi di Binance. Order gagal fill ditandai GAGAL, tidak dihitung berjalan/PnL, dan tidak mematikan API full auto. Order yang statusnya belum pasti ditandai BELUM TERVERIFIKASI, tidak dihitung, tidak di-settle, dan diverifikasi ulang berkala.
+
 ## Versi 2.17
 
 Sinyal saat mode LIVE tidak lagi tercatat sebagai paper di Riwayat: hanya bet live yang tampil, paper lama tetap ada, aturan cooldown/cap/jeda tetap sama. Notifikasi hasil bet live baru: terpasang (arah, stake, share, jam target WIB), menang/kalah (share dan PnL), dan tidak terpasang bila order API gagal. Paper tidak memicu notifikasi ini; alarm sinyal tetap.
