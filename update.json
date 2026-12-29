@@ -1,7 +1,7 @@
 {
-    "changelog": "Icon aplikasi baru petir kuning, splash screen logo baru, dan kunci aplikasi opsional memakai PIN/pola/sidik jari bawaan HP. Kunci bisa diaktifkan/dinonaktifkan di Atur > Keamanan, default mati sesudah update; mengaktifkan dan menonaktifkan wajib verifikasi dulu. Monitor sinyal dan API full auto tetap jalan di latar belakang saat tampilan terkunci.",
-    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.13/EDRA-Trader.apk",
-    "sha256": "1a3183324ea82b48ab3012b8be01bfc1614a908dfe725182d9ff644af55f12df",
-    "versionCode": 24,
-    "versionName": "2.13"
+    "changelog": "Panduan install & update ditambahkan di Atur > Tentang, termasuk langkah menghadapi peringatan Play Protect \"Aplikasi berbahaya\" saat install di luar Play Store: ketuk Detail selengkapnya lalu Tetap install bila tersedia, jangan matikan Play Protect permanen. Ringkasannya juga tampil di dialog update. Strategi, live, API, dan kunci aplikasi tidak diubah.",
+    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.14/EDRA-Trader.apk",
+    "sha256": "3cc41840310a85f9a4f45c99b2da70d788d308175e52cdc9eff96add96afa0e6",
+    "versionCode": 25,
+    "versionName": "2.14"
 }
