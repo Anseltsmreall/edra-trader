@@ -10,6 +10,10 @@ Versi terbaru tersedia di halaman Releases.
 
 Bukan nasihat keuangan. Trading dan prediction market berisiko kehilangan modal. Hasil backtest dan paper trading tidak menjamin hasil live. Lakukan riset sendiri (DYOR) dan tanggung risiko keputusan Anda.
 
+## Versi 2.13
+
+Icon aplikasi baru petir kuning, splash screen logo baru, dan kunci aplikasi opsional memakai PIN/pola/sidik jari bawaan HP. Kunci bisa diaktifkan/dinonaktifkan di Atur > Keamanan, default mati sesudah update; mengaktifkan dan menonaktifkan wajib verifikasi dulu. Monitor sinyal dan API full auto tetap jalan di latar belakang saat tampilan terkunci.
+
 ## Versi 2.12
 
 Menu Kontrol Live dihapus dari Atur, tombol Buka Binance Predict di
