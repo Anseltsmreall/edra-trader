@@ -34,21 +34,9 @@ Versi terbaru tersedia di halaman Releases.
 
 Bukan nasihat keuangan. Trading dan prediction market berisiko kehilangan modal. Hasil backtest dan paper trading tidak menjamin hasil live. Lakukan riset sendiri (DYOR) dan tanggung risiko keputusan Anda.
 
-## Versi 2.26
+## Versi 2.27
 
-Notifikasi margin live server: saat Mode Server aktif, aplikasi berkala memeriksa riwayat server dan memberi notifikasi margin live terpasang serta menang/kalah (arah, share, PnL) sama seperti mode HP, sekali per margin. Riwayat lama saat pertama aktif tidak dinotifikasi. Strategi, guard, dan order tidak berubah.
-
-## Versi 2.25
-
-Mode Server kini bisa langsung tanpa VPN: alamat server bawaan memakai HTTPS publik terenkripsi, aplikasi Tailscale tidak perlu dinyalakan. Token server tetap wajib. Strategi, guard, dan order tidak berubah.
-
-## Versi 2.24
-
-Perbaikan Mode Server: koneksi HTTP ke server EDRA lewat alamat jaringan pribadi kini diizinkan khusus alamat itu dan localhost, jadi cek status server tidak lagi gagal cleartext. Host lain tetap wajib HTTPS. Strategi, guard, dan order tidak berubah.
-
-## Versi 2.23
-
-Mode Server VPS baru di Atur > Mode Server: dua mode HP atau Server, hanya satu aktif memasang margin agar tidak dobel. Mode HP seperti sebelumnya. Mode Server aplikasi hanya memantau status/riwayat server dan mengirim pengaturan; server VPS memantau sinyal dan memasang margin terus walau HP mati atau tidak ada internet, strategi dan guard sama. Alamat server dan token diisi di Atur > Mode Server. API key server diisi pemilik sendiri; live server awalnya mati (paper) sampai dinyalakan manual sesudah tes koneksi lolos.
+Mode Server dihapus: aplikasi kembali HP saja. Menu, alamat/token, dan notifikasi server dibuang; pengaturan server lama dibersihkan otomatis. Strategi, guard, order, dan notifikasi live HP tidak berubah.
 
 ## Versi 2.22
 

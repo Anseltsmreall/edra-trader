@@ -1,7 +1,7 @@
 {
-    "changelog": "Notifikasi margin live server: saat Mode Server aktif, aplikasi berkala memeriksa riwayat server dan memberi notifikasi margin live terpasang serta menang/kalah (arah, share, PnL) sama seperti mode HP, sekali per margin. Riwayat lama saat pertama aktif tidak dinotifikasi. Strategi, guard, dan order tidak berubah.",
-    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.26/EDRA-Trader.apk",
-    "sha256": "295f11b705e93c46c5bf093e2cc78f39c1aab96199fef1f16f42bac63d146247",
-    "versionCode": 37,
-    "versionName": "2.26"
+    "changelog": "Mode Server dihapus: aplikasi kembali HP saja. Menu, alamat/token, dan notifikasi server dibuang; pengaturan server lama dibersihkan otomatis. Strategi, guard, order, dan notifikasi live HP tidak berubah.",
+    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.27/EDRA-Trader.apk",
+    "sha256": "f073516f222afa55f3da8b05097783b3c829ea890cc3998f1288df114a1e9180",
+    "versionCode": 38,
+    "versionName": "2.27"
 }
