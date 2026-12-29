@@ -34,33 +34,37 @@ Versi terbaru tersedia di halaman Releases.
 
 Bukan nasihat keuangan. Trading dan prediction market berisiko kehilangan modal. Hasil backtest dan paper trading tidak menjamin hasil live. Lakukan riset sendiri (DYOR) dan tanggung risiko keputusan Anda.
 
+## Versi 2.22
+
+Semua tulisan lama di aplikasi, notifikasi, pengaturan, dan changelog diganti menjadi margin (misalnya Paper 3 margin, Margin LIVE tercatat, custom size margin). Logika strategi, guard, dan order tidak berubah.
+
 ## Versi 2.21
 
-Disclaimer sekarang tampil di atas changelog di Atur > Tentang. Link Telegram resmi ditambahkan di Atur > Tentang: channel t.me/edratrader dan grup diskusi & laporan t.me/edratraderdiskusi. Custom size bet di Atur > Strategi: stake paper dan live 0,1-100 USDT, default tetap 1 USDT; order live ditolak bila saldo Prediction kurang dari stake, guard share maks 0,52 tidak berubah dan amountOut/minReceive diskalakan mengikuti stake. Mode arah Dua arah (default), Hanya NAIK, atau Hanya TURUN berlaku paper dan live. Batas rugi harian dan target untung harian live (hari WIB, default mati): bila PnL live hari itu mencapai batas/target, bet live berhenti hari itu dengan notifikasi dan status jelas; paper tetap jalan. Strategi Default Babuku, cooldown t+13 permanen, verifikasi fill, PnL data Binance, dan Riwayat Order Binance tidak berubah.
+Disclaimer sekarang tampil di atas changelog di Atur > Tentang. Link Telegram resmi ditambahkan di Atur > Tentang: channel t.me/edratrader dan grup diskusi & laporan t.me/edratraderdiskusi. Custom size margin di Atur > Strategi: stake paper dan live 0,1-100 USDT, default tetap 1 USDT; order live ditolak bila saldo Prediction kurang dari stake, guard share maks 0,52 tidak berubah dan amountOut/minReceive diskalakan mengikuti stake. Mode arah Dua arah (default), Hanya NAIK, atau Hanya TURUN berlaku paper dan live. Batas rugi harian dan target untung harian live (hari WIB, default mati): bila PnL live hari itu mencapai batas/target, margin live berhenti hari itu dengan notifikasi dan status jelas; paper tetap jalan. Strategi Default Babuku, cooldown t+13 permanen, verifikasi fill, PnL data Binance, dan Riwayat Order Binance tidak berubah.
 
 ## Versi 2.20
 
-Cooldown t+13 kembali menjadi pengaman bawaan tetap: saklar Cooldown di Atur > Strategi dihapus dan cooldown selalu berlaku untuk paper dan live; pengaturan lama diabaikan. Koreksi PnL live: semua bet live yang fill-nya belum terverifikasi Binance, termasuk yang sudah settle, diverifikasi ulang ke riwayat order Binance; yang terbukti gagal fill ditandai GAGAL dan dikeluarkan dari hitungan bet/PnL/kalender, yang belum pasti ditandai BELUM TERVERIFIKASI dan tidak dihitung sampai pasti. PnL live dihitung dari data order/history Binance (share dan USDT terisi nyata) dengan label sumber di Beranda. Riwayat Order Binance baru di tab Riwayat dengan tombol refresh, hanya dibaca tanpa menampilkan kredensial.
+Cooldown t+13 kembali menjadi pengaman bawaan tetap: saklar Cooldown di Atur > Strategi dihapus dan cooldown selalu berlaku untuk paper dan live; pengaturan lama diabaikan. Koreksi PnL live: semua margin live yang fill-nya belum terverifikasi Binance, termasuk yang sudah settle, diverifikasi ulang ke riwayat order Binance; yang terbukti gagal fill ditandai GAGAL dan dikeluarkan dari hitungan margin/PnL/kalender, yang belum pasti ditandai BELUM TERVERIFIKASI dan tidak dihitung sampai pasti. PnL live dihitung dari data order/history Binance (share dan USDT terisi nyata) dengan label sumber di Beranda. Riwayat Order Binance baru di tab Riwayat dengan tombol refresh, hanya dibaca tanpa menampilkan kredensial.
 
 ## Versi 2.19
 
-Cooldown t+13 sekarang bisa diaktifkan/dinonaktifkan di Atur > Strategi, default tetap aktif. Bila dinonaktifkan, sinyal berikutnya boleh langsung candle berikutnya yang memenuhi syarat (paper dan live); satu bet berjalan, anti-dobel per candle, jeda 24 candle setelah 2 kalah searah, cap Default, dan guard API/share maks 0,52 tetap berlaku. Status cooldown tampil di label strategi Beranda dan Atur. Cek update diperbaiki agar tidak membaca manifest lama dari cache.
+Cooldown t+13 sekarang bisa diaktifkan/dinonaktifkan di Atur > Strategi, default tetap aktif. Bila dinonaktifkan, sinyal berikutnya boleh langsung candle berikutnya yang memenuhi syarat (paper dan live); satu margin berjalan, anti-dobel per candle, jeda 24 candle setelah 2 kalah searah, cap Default, dan guard API/share maks 0,52 tetap berlaku. Status cooldown tampil di label strategi Beranda dan Atur. Cek update diperbaiki agar tidak membaca manifest lama dari cache.
 
 ## Versi 2.18
 
-Perbaikan penting: bet live hanya dicatat dan dinotifikasi terpasang bila fill order terkonfirmasi di Binance. Order gagal fill ditandai GAGAL, tidak dihitung berjalan/PnL, dan tidak mematikan API full auto. Order yang statusnya belum pasti ditandai BELUM TERVERIFIKASI, tidak dihitung, tidak di-settle, dan diverifikasi ulang berkala.
+Perbaikan penting: margin live hanya dicatat dan dinotifikasi terpasang bila fill order terkonfirmasi di Binance. Order gagal fill ditandai GAGAL, tidak dihitung berjalan/PnL, dan tidak mematikan API full auto. Order yang statusnya belum pasti ditandai BELUM TERVERIFIKASI, tidak dihitung, tidak di-settle, dan diverifikasi ulang berkala.
 
 ## Versi 2.17
 
-Sinyal saat mode LIVE tidak lagi tercatat sebagai paper di Riwayat: hanya bet live yang tampil, paper lama tetap ada, aturan cooldown/cap/jeda tetap sama. Notifikasi hasil bet live baru: terpasang (arah, stake, share, jam target WIB), menang/kalah (share dan PnL), dan tidak terpasang bila order API gagal. Paper tidak memicu notifikasi ini; alarm sinyal tetap.
+Sinyal saat mode LIVE tidak lagi tercatat sebagai paper di Riwayat: hanya margin live yang tampil, paper lama tetap ada, aturan cooldown/cap/jeda tetap sama. Notifikasi hasil margin live baru: terpasang (arah, stake, share, jam target WIB), menang/kalah (share dan PnL), dan tidak terpasang bila order API gagal. Paper tidak memicu notifikasi ini; alarm sinyal tetap.
 
 ## Versi 2.16
 
-Kalender PnL diperbaiki menjadi Kalender PnL Live: hanya menghitung PnL bet LIVE tercatat. Sel tanggal, warna, ringkasan bulan, detail tanggal, menang/kalah, winrate, dan hari terbaik/terburuk semuanya live saja; paper tidak ikut angka kalender. Filter Semua/Paper/Live di kalender dihapus. Riwayat di luar kalender tetap paper + live dengan filter seperti sebelumnya. Strategi, live, API, dan kunci aplikasi tidak diubah.
+Kalender PnL diperbaiki menjadi Kalender PnL Live: hanya menghitung PnL margin LIVE tercatat. Sel tanggal, warna, ringkasan bulan, detail tanggal, menang/kalah, winrate, dan hari terbaik/terburuk semuanya live saja; paper tidak ikut angka kalender. Filter Semua/Paper/Live di kalender dihapus. Riwayat di luar kalender tetap paper + live dengan filter seperti sebelumnya. Strategi, live, API, dan kunci aplikasi tidak diubah.
 
 ## Versi 2.15
 
-Kalender PnL baru di tab Riwayat: kalender bulan berjalan bisa pindah bulan, PnL tiap tanggal hijau/merah menurut waktu WIB, tanda hari ini dan bet berjalan, filter Semua/Paper/Live, ringkasan bulan (PnL paper/live/total, menang-kalah, winrate, hari hijau/merah, hari terbaik/terburuk), dan detail lengkap tiap tanggal berisi jumlah bet, menang/kalah/berjalan, winrate, PnL paper/live/total, bet terbaik/terburuk, rentetan terpanjang, dan daftar bet hari itu. Data hanya dari riwayat paper + live tercatat aplikasi. Strategi, live, API, dan kunci aplikasi tidak diubah.
+Kalender PnL baru di tab Riwayat: kalender bulan berjalan bisa pindah bulan, PnL tiap tanggal hijau/merah menurut waktu WIB, tanda hari ini dan margin berjalan, filter Semua/Paper/Live, ringkasan bulan (PnL paper/live/total, menang-kalah, winrate, hari hijau/merah, hari terbaik/terburuk), dan detail lengkap tiap tanggal berisi jumlah margin, menang/kalah/berjalan, winrate, PnL paper/live/total, margin terbaik/terburuk, rentetan terpanjang, dan daftar margin hari itu. Data hanya dari riwayat paper + live tercatat aplikasi. Strategi, live, API, dan kunci aplikasi tidak diubah.
 
 ## Versi 2.14
 
@@ -73,7 +77,7 @@ Icon aplikasi baru petir kuning, splash screen logo baru, dan kunci aplikasi ops
 ## Versi 2.12
 
 Menu Kontrol Live dihapus dari Atur, tombol Buka Binance Predict di
-Beranda dihapus, dan aturan maksimal 10 bet per seri dihapus. Live
+Beranda dihapus, dan aturan maksimal 10 margin per seri dihapus. Live
 mengikuti sinyal EDRA selama mode LIVE/API full auto menyala, stake
 tetap 1 USDT dan pengaman API lain tetap berlaku. Warna watermark
 di layar diganti kuning.
@@ -84,7 +88,7 @@ Tampilan Riwayat baru: kartu ringkasan winrate, PnL paper, dan
 jumlah menang/kalah dari riwayat paper + live yang tercatat
 aplikasi, dengan filter Semua, Paper, Live, Menang, dan Kalah.
 Setiap baris berlabel Paper/Live, arah, jam WIB, dan PnL; garis
-hijau menang, merah kalah, kuning berjalan. Bet live yang
+hijau menang, merah kalah, kuning berjalan. Margin live yang
 dieksekusi lewat API aplikasi tercatat di riwayat dan bisa disaring
 lewat filter Live; klik manual Chrome tidak diklaim tercatat. Menu
 Atur ringkas berkelompok bisa dibuka/dilipat: Strategi (Default

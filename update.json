@@ -1,7 +1,7 @@
 {
-    "changelog": "Disclaimer sekarang tampil di atas changelog di Atur > Tentang. Link Telegram resmi ditambahkan di Atur > Tentang: channel t.me/edratrader dan grup diskusi & laporan t.me/edratraderdiskusi. Custom size bet di Atur > Strategi: stake paper dan live 0,1-100 USDT, default tetap 1 USDT; order live ditolak bila saldo Prediction kurang dari stake, guard share maks 0,52 tidak berubah dan amountOut/minReceive diskalakan mengikuti stake. Mode arah Dua arah (default), Hanya NAIK, atau Hanya TURUN berlaku paper dan live. Batas rugi harian dan target untung harian live (hari WIB, default mati): bila PnL live hari itu mencapai batas/target, bet live berhenti hari itu dengan notifikasi dan status jelas; paper tetap jalan. Strategi Default Babuku, cooldown t+13 permanen, verifikasi fill, PnL data Binance, dan Riwayat Order Binance tidak berubah.",
-    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.21/EDRA-Trader.apk",
-    "sha256": "a887ab5832321db53f45d9e3aade9b2acdb793053cd8f2f54e1593565e902196",
-    "versionCode": 32,
-    "versionName": "2.21"
+    "changelog": "Semua tulisan lama di aplikasi, notifikasi, pengaturan, dan changelog diganti menjadi margin (misalnya Paper 3 margin, Margin LIVE tercatat, custom size margin). Logika strategi Default Babuku, cooldown t+13 permanen, guard share maks 0,52, verifikasi fill, PnL data Binance, dan order tidak berubah.",
+    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.22/EDRA-Trader.apk",
+    "sha256": "96a381f074cc44fb117b7b1c34360a4d8a156ada8ac9c4c77a6edb5f06e7246e",
+    "versionCode": 33,
+    "versionName": "2.22"
 }
