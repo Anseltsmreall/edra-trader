@@ -34,6 +34,10 @@ Versi terbaru tersedia di halaman Releases.
 
 Bukan nasihat keuangan. Trading dan prediction market berisiko kehilangan modal. Hasil backtest dan paper trading tidak menjamin hasil live. Lakukan riset sendiri (DYOR) dan tanggung risiko keputusan Anda.
 
+## Versi 2.21
+
+Disclaimer sekarang tampil di atas changelog di Atur > Tentang. Link Telegram resmi ditambahkan di Atur > Tentang: channel t.me/edratrader dan grup diskusi & laporan t.me/edratraderdiskusi. Custom size bet di Atur > Strategi: stake paper dan live 0,1-100 USDT, default tetap 1 USDT; order live ditolak bila saldo Prediction kurang dari stake, guard share maks 0,52 tidak berubah dan amountOut/minReceive diskalakan mengikuti stake. Mode arah Dua arah (default), Hanya NAIK, atau Hanya TURUN berlaku paper dan live. Batas rugi harian dan target untung harian live (hari WIB, default mati): bila PnL live hari itu mencapai batas/target, bet live berhenti hari itu dengan notifikasi dan status jelas; paper tetap jalan. Strategi Default Babuku, cooldown t+13 permanen, verifikasi fill, PnL data Binance, dan Riwayat Order Binance tidak berubah.
+
 ## Versi 2.20
 
 Cooldown t+13 kembali menjadi pengaman bawaan tetap: saklar Cooldown di Atur > Strategi dihapus dan cooldown selalu berlaku untuk paper dan live; pengaturan lama diabaikan. Koreksi PnL live: semua bet live yang fill-nya belum terverifikasi Binance, termasuk yang sudah settle, diverifikasi ulang ke riwayat order Binance; yang terbukti gagal fill ditandai GAGAL dan dikeluarkan dari hitungan bet/PnL/kalender, yang belum pasti ditandai BELUM TERVERIFIKASI dan tidak dihitung sampai pasti. PnL live dihitung dari data order/history Binance (share dan USDT terisi nyata) dengan label sumber di Beranda. Riwayat Order Binance baru di tab Riwayat dengan tombol refresh, hanya dibaca tanpa menampilkan kredensial.
