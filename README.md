@@ -34,6 +34,10 @@ Versi terbaru tersedia di halaman Releases.
 
 Bukan nasihat keuangan. Trading dan prediction market berisiko kehilangan modal. Hasil backtest dan paper trading tidak menjamin hasil live. Lakukan riset sendiri (DYOR) dan tanggung risiko keputusan Anda.
 
+## Versi 2.28
+
+Kegagalan sementara tidak lagi mematikan mode LIVE dan API full auto: sinyal yang terlambat lewat menit pertama, harga share di atas cutoff 0,52, saldo kurang, posisi/order aktif, market belum siap, atau jaringan terganggu sebelum order hanya melewati sinyal itu; sinyal berikutnya tetap jalan. Hanya masalah tes koneksi/kredensial/IP-izin/API-key/wallet-SAS yang mengembalikan PAPER dan mematikan API. Deteksi candle tutup dipercepat di batas 5 menit (cek data tiap 5 detik di awal candle baru, WebSocket diam >15 detik diganti cek cadangan). Strategi, cooldown t+13 permanen, guard share 0,52, dan jendela menit pertama tidak berubah.
+
 ## Versi 2.27
 
 Mode Server dihapus: aplikasi kembali HP saja. Menu, alamat/token, dan notifikasi server dibuang; pengaturan server lama dibersihkan otomatis. Strategi, guard, order, dan notifikasi live HP tidak berubah.
