@@ -34,6 +34,10 @@ Versi terbaru tersedia di halaman Releases.
 
 Bukan nasihat keuangan. Trading dan prediction market berisiko kehilangan modal. Hasil backtest dan paper trading tidak menjamin hasil live. Lakukan riset sendiri (DYOR) dan tanggung risiko keputusan Anda.
 
+## Versi 2.30
+
+Fitur quote riset tren dihapus atas permintaan pengguna: kartu Quote Riset Tren di tab Riwayat dan saklar Catat quote riset tren di Atur > Strategi dibuang, pencatatan quote momentum awal candle berhenti, dan data catatan quote lama dibersihkan otomatis. Kredensial, mode LIVE/PAPER, API full auto, strategi Default/Terus Trade, custom size margin, riwayat margin/order, cooldown t+13 permanen, guard share maks 0,52, dan order live tidak berubah.
+
 ## Versi 2.29
 
 Fitur riset follow tren: catat quote share tanpa order. Saat momentum awal candle mencapai 0,5 ATR di menit pertama atau 0,75 ATR di menit kedua, aplikasi hanya membaca quote share Binance dan mencatat harganya, untuk membuktikan apakah share masih terjangkau sesudah gerakan awal. Tidak ada margin dipasang dari fitur ini. Saklarnya di Atur > Strategi (menyala sesudah update, bisa dimatikan), hasilnya di kartu Quote Riset Tren tab Riwayat: jumlah catatan, rata-rata harga share, persen quote <=0,52, dan winrate arah. Strategi Default/Terus Trade, cooldown t+13 permanen, guard share maks 0,52, dan order live tidak berubah.
