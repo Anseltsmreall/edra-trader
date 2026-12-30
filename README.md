@@ -34,6 +34,10 @@ Versi terbaru tersedia di halaman Releases.
 
 Bukan nasihat keuangan. Trading dan prediction market berisiko kehilangan modal. Hasil backtest dan paper trading tidak menjamin hasil live. Lakukan riset sendiri (DYOR) dan tanggung risiko keputusan Anda.
 
+## Versi 2.34
+
+Perbaikan sumber data candle: aplikasi tidak lagi mencampur riwayat Binance global dengan candle WebSocket Binance US. Volume kedua pasar tidak sebanding dan pencampuran itu bisa membuat sinyal valid hilang menjadi NO TRADE. Sekarang satu seri keputusan sinyal berasal dari satu venue konsisten; Binance global diutamakan, Binance US hanya fallback utuh, dan bila venue berubah riwayat venue baru dimuat ulang sebelum sinyal dinilai. Beranda menampilkan sumber Binance global atau Binance US cadangan, log mencatat perubahan venue. Strategi, Terus Trade, cooldown t+13 permanen, guard menit pertama, share maks 0,52, anti-dobel, fill verification, PnL Binance, pair USDT/IDR, dialog update rincian dan ukuran, kredensial, LIVE/API, custom size margin, riwayat, kalender, notifikasi, dan order live tidak berubah.
+
 ## Versi 2.33
 
 Perbaikan deteksi sinyal di batas candle: bila candle sinyal sudah tutup tetapi candle target belum tersedia di data, aplikasi tidak lagi mengunci penilaian. Tick candle target pertama dan REST cepat menilai ulang segera, tick pemantau berjalan di thread khusus, dan wake lock singkat menjaga boundary candle. Kartu sinyal terblokir kini menampilkan jam deteksi dan sumbernya, dan log lokal mencatat waktu deteksi/order tanpa kredensial. Guard menit pertama, share maks 0,52, cooldown t+13 permanen, anti-dobel, strategi, pair USDT/IDR, dialog update rincian dan ukuran, mode LIVE/PAPER, API full auto, kredensial, riwayat, dan order live tidak berubah.
