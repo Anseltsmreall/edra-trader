@@ -1,8 +1,8 @@
 {
-    "apkSizeBytes": 242663,
-    "changelog": "Data candle dikunci ke Binance global saja, tanpa fallback Binance US. WebSocket hanya memakai endpoint Binance global dan REST klines hanya data-api.binance.vision/api.binance.com. Bila Binance global gagal atau putus, aplikasi menampilkan data tidak tersedia dan reconnect ke Binance global; sinyal tidak dinilai dari data venue lain atau seri campuran. Beranda dan Grafik menampilkan label Binance global, log mencatat sumber/reconnect tanpa kredensial. Strategi, Terus Trade, cooldown t+13 permanen, guard menit pertama, share maks 0,52, anti-dobel, fill verification, PnL Binance, pair USDT/IDR, dialog update rincian dan ukuran, kredensial, LIVE/API, custom size margin, riwayat, kalender, notifikasi, dan order live tidak berubah.",
-    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.35/EDRA-Trader.apk",
-    "sha256": "c941d352728862a45f575479d92e75a01903e423873638587b6be9bb4df6b570",
-    "versionCode": 46,
-    "versionName": "2.35"
+    "apkSizeBytes": 250935,
+    "changelog": "Desain tampilan diperbarui sesuai mockup yang disetujui: Beranda, Grafik, Riwayat, dan Atur kini memakai kartu kaca dark navy-black, aksen kuning petir, ikon menu, chip status, ringkasan mode/strategi/API dari keadaan asli, bottom navbar premium, dan dialog popup rounded gelap dengan tombol utama kuning. Dialog update tetap menampilkan rincian, ukuran APK, dan SHA-256. Hanya tampilan: strategi Default/Terus Trade, cooldown t+13 permanen, guard menit pertama, share maks 0,52, anti-dobel, fill verification, PnL Binance, pair USDT/IDR, kredensial, LIVE/API, custom size margin, riwayat, kalender, notifikasi, dan order live tidak berubah.",
+    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.36/EDRA-Trader.apk",
+    "sha256": "57e7197abd639792b9617bca933243b362e050030012ac9b7430166c6dfe096b",
+    "versionCode": 47,
+    "versionName": "2.36"
 }
