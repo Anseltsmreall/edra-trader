@@ -34,6 +34,10 @@ Versi terbaru tersedia di halaman Releases.
 
 Bukan nasihat keuangan. Trading dan prediction market berisiko kehilangan modal. Hasil backtest dan paper trading tidak menjamin hasil live. Lakukan riset sendiri (DYOR) dan tanggung risiko keputusan Anda.
 
+## Versi 2.31
+
+Pair USDT/IDR ditambahkan di Beranda: kartu kurs USDT/IDR dari data publik Binance, diperbarui berkala selama aplikasi tampil, lengkap dengan waktu update. Saldo asli Prediction dan PnL live sekarang juga menampilkan estimasi rupiah di bawah angka USDT. Bila kurs gagal dimuat, aplikasi menampilkan kurs terakhir yang valid dengan waktunya atau keterangan kurs USDT/IDR belum tersedia; angka USDT tetap jalan. Hanya tampilan kurs, bukan pair trading baru: strategi Default/Terus Trade, cooldown t+13 permanen, guard share maks 0,52, mode LIVE/PAPER, API full auto, kredensial, riwayat, dan order live tidak berubah.
+
 ## Versi 2.30
 
 Fitur quote riset tren dihapus atas permintaan pengguna: kartu Quote Riset Tren di tab Riwayat dan saklar Catat quote riset tren di Atur > Strategi dibuang, pencatatan quote momentum awal candle berhenti, dan data catatan quote lama dibersihkan otomatis. Kredensial, mode LIVE/PAPER, API full auto, strategi Default/Terus Trade, custom size margin, riwayat margin/order, cooldown t+13 permanen, guard share maks 0,52, dan order live tidak berubah.
