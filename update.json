@@ -1,7 +1,8 @@
 {
-    "changelog": "Pair USDT/IDR ditambahkan di Beranda: kartu kurs USDT/IDR dari data publik Binance, diperbarui berkala selama aplikasi tampil, lengkap dengan waktu update. Saldo asli Prediction dan PnL live sekarang juga menampilkan estimasi rupiah di bawah angka USDT. Bila kurs gagal dimuat, aplikasi menampilkan kurs terakhir yang valid dengan waktunya atau keterangan kurs USDT/IDR belum tersedia; angka USDT tetap jalan. Hanya tampilan kurs, bukan pair trading baru: strategi Default/Terus Trade, cooldown t+13 permanen, guard share maks 0,52, mode LIVE/PAPER, API full auto, kredensial, riwayat, dan order live tidak berubah.",
-    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.31/EDRA-Trader.apk",
-    "sha256": "8fc89cf3c676239c3b8c97527a087cf483223614ac1762adab4731a05f4b9896",
-    "versionCode": 42,
-    "versionName": "2.31"
+    "apkSizeBytes": 238567,
+    "changelog": "Dialog cek update sekarang menampilkan rincian aplikasi dengan jelas: nama EDRA Trader, versi terpasang, versi terbaru, ukuran APK update, rincian perubahan, dan SHA-256 lengkap yang tampil rapi tanpa terpotong. Metadata update kini memuat ukuran APK; manifest lama tanpa ukuran tetap dibaca dan ditampilkan jujur sebagai ukuran belum tersedia. Tombol Buka tautan, Tutup, dan Unduh & install tetap sama. Pair USDT/IDR, strategi Default/Terus Trade, cooldown t+13 permanen, guard share maks 0,52, mode LIVE/PAPER, API full auto, kredensial, riwayat, dan order live tidak berubah.",
+    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.32/EDRA-Trader.apk",
+    "sha256": "c3daf1984dbff3f57d8d11b8e186c45cf308c78a3126c2c60fe65e10b18b4f8b",
+    "versionCode": 43,
+    "versionName": "2.32"
 }
