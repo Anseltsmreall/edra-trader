@@ -34,6 +34,10 @@ Versi terbaru tersedia di halaman Releases.
 
 Bukan nasihat keuangan. Trading dan prediction market berisiko kehilangan modal. Hasil backtest dan paper trading tidak menjamin hasil live. Lakukan riset sendiri (DYOR) dan tanggung risiko keputusan Anda.
 
+## Versi 2.33
+
+Perbaikan deteksi sinyal di batas candle: bila candle sinyal sudah tutup tetapi candle target belum tersedia di data, aplikasi tidak lagi mengunci penilaian. Tick candle target pertama dan REST cepat menilai ulang segera, tick pemantau berjalan di thread khusus, dan wake lock singkat menjaga boundary candle. Kartu sinyal terblokir kini menampilkan jam deteksi dan sumbernya, dan log lokal mencatat waktu deteksi/order tanpa kredensial. Guard menit pertama, share maks 0,52, cooldown t+13 permanen, anti-dobel, strategi, pair USDT/IDR, dialog update rincian dan ukuran, mode LIVE/PAPER, API full auto, kredensial, riwayat, dan order live tidak berubah.
+
 ## Versi 2.32
 
 Dialog cek update sekarang menampilkan rincian aplikasi dengan jelas: nama EDRA Trader, versi terpasang, versi terbaru, ukuran APK update, rincian perubahan, dan SHA-256 lengkap yang tampil rapi tanpa terpotong. Metadata update kini memuat ukuran APK; manifest lama tanpa ukuran tetap dibaca dan ditampilkan jujur sebagai ukuran belum tersedia. Tombol Buka tautan, Tutup, dan Unduh & install tetap sama. Pair USDT/IDR, strategi Default/Terus Trade, cooldown t+13 permanen, guard share maks 0,52, mode LIVE/PAPER, API full auto, kredensial, riwayat, dan order live tidak berubah.
