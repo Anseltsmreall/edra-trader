@@ -34,6 +34,10 @@ Versi terbaru tersedia di halaman Releases.
 
 Bukan nasihat keuangan. Trading dan prediction market berisiko kehilangan modal. Hasil backtest dan paper trading tidak menjamin hasil live. Lakukan riset sendiri (DYOR) dan tanggung risiko keputusan Anda.
 
+## Versi 2.29
+
+Fitur riset follow tren: catat quote share tanpa order. Saat momentum awal candle mencapai 0,5 ATR di menit pertama atau 0,75 ATR di menit kedua, aplikasi hanya membaca quote share Binance dan mencatat harganya, untuk membuktikan apakah share masih terjangkau sesudah gerakan awal. Tidak ada margin dipasang dari fitur ini. Saklarnya di Atur > Strategi (menyala sesudah update, bisa dimatikan), hasilnya di kartu Quote Riset Tren tab Riwayat: jumlah catatan, rata-rata harga share, persen quote <=0,52, dan winrate arah. Strategi Default/Terus Trade, cooldown t+13 permanen, guard share maks 0,52, dan order live tidak berubah.
+
 ## Versi 2.28
 
 Kegagalan sementara tidak lagi mematikan mode LIVE dan API full auto: sinyal yang terlambat lewat menit pertama, harga share di atas cutoff 0,52, saldo kurang, posisi/order aktif, market belum siap, atau jaringan terganggu sebelum order hanya melewati sinyal itu; sinyal berikutnya tetap jalan. Hanya masalah tes koneksi/kredensial/IP-izin/API-key/wallet-SAS yang mengembalikan PAPER dan mematikan API. Deteksi candle tutup dipercepat di batas 5 menit (cek data tiap 5 detik di awal candle baru, WebSocket diam >15 detik diganti cek cadangan). Strategi, cooldown t+13 permanen, guard share 0,52, dan jendela menit pertama tidak berubah.
