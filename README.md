@@ -34,8 +34,9 @@ Versi terbaru tersedia di halaman Releases.
 
 Bukan nasihat keuangan. Trading dan prediction market berisiko kehilangan modal. Hasil backtest dan paper trading tidak menjamin hasil live. Lakukan riset sendiri (DYOR) dan tanggung risiko keputusan Anda.
 
-## Versi 2.38
+## Versi 2.39
 
-• Perbaikan status sinyal: margin yang sudah terpasang tidak lagi tampil TERBLOKIR.
-• Riwayat Order Binance menampilkan maksimal 5 order terbaru.
-• Strategi dan guard order tidak berubah.
+• Kartu sinyal mengikuti status fill Binance.
+• Fill gagal tampil TIDAK TERPASANG.
+• Fill belum terverifikasi tampil DIPROSES.
+• Tanpa retry; strategi dan guard tidak berubah.

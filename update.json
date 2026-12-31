@@ -1,8 +1,8 @@
 {
     "apkSizeBytes": 250935,
-    "changelog": "• Perbaikan status sinyal: margin yang sudah terpasang tidak lagi tampil TERBLOKIR.\n• Riwayat Order Binance menampilkan maksimal 5 order terbaru.\n• Strategi dan guard order tidak berubah.",
-    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.38/EDRA-Trader.apk",
-    "sha256": "523bbeb029ac460d6d9adb4e17f22538158f18d3c9bdf6530e4297da3e346d7a",
-    "versionCode": 49,
-    "versionName": "2.38"
+    "changelog": "• Kartu sinyal mengikuti status fill Binance.\n• Fill gagal tampil TIDAK TERPASANG.\n• Fill belum terverifikasi tampil DIPROSES.\n• Tanpa retry; strategi dan guard tidak berubah.",
+    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.39/EDRA-Trader.apk",
+    "sha256": "c32766324fd07873870775973ac81bd76f33e433c939c2f1f54a633ba9fbf682",
+    "versionCode": 50,
+    "versionName": "2.39"
 }
