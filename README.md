@@ -34,6 +34,8 @@ Versi terbaru tersedia di halaman Releases.
 
 Bukan nasihat keuangan. Trading dan prediction market berisiko kehilangan modal. Hasil backtest dan paper trading tidak menjamin hasil live. Lakukan riset sendiri (DYOR) dan tanggung risiko keputusan Anda.
 
-## Versi 2.37
+## Versi 2.38
 
-Cutoff quote share live disesuaikan atas persetujuan Ansel sesudah hitungan EV: quote sampai 0,55 diterima, di atas 0,55 ditolak. amountOut minimal menjadi 1,70x stake dan minReceive minimal 1,65x stake, diskalakan konsisten dengan cutoff 0,55 serta fee/slippage wajar, agar quote 0,53-0,55 benar-benar bisa masuk. Strategi Default/Terus Trade, cooldown t+13 permanen, guard menit pertama, anti-dobel, fill verification, PnL Binance, pair USDT/IDR, kredensial, LIVE/API, custom size margin, riwayat, kalender, notifikasi, dan order live lain tidak berubah.
+• Perbaikan status sinyal: margin yang sudah terpasang tidak lagi tampil TERBLOKIR.
+• Riwayat Order Binance menampilkan maksimal 5 order terbaru.
+• Strategi dan guard order tidak berubah.

@@ -1,8 +1,8 @@
 {
     "apkSizeBytes": 250935,
-    "changelog": "Cutoff quote share live disesuaikan atas persetujuan Ansel sesudah hitungan EV: quote sampai 0,55 diterima, di atas 0,55 ditolak. amountOut minimal menjadi 1,70x stake dan minReceive minimal 1,65x stake, diskalakan konsisten dengan cutoff 0,55 serta fee/slippage wajar, agar quote 0,53-0,55 benar-benar bisa masuk. Strategi Default/Terus Trade, cooldown t+13 permanen, guard menit pertama, anti-dobel, fill verification, PnL Binance, pair USDT/IDR, kredensial, LIVE/API, custom size margin, riwayat, kalender, notifikasi, dan order live lain tidak berubah.",
-    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.37/EDRA-Trader.apk",
-    "sha256": "63018977e155d3d7d1280a9dad919a9ef06ab44d9735f5c3c5131463bfbde2c4",
-    "versionCode": 48,
-    "versionName": "2.37"
+    "changelog": "• Perbaikan status sinyal: margin yang sudah terpasang tidak lagi tampil TERBLOKIR.\n• Riwayat Order Binance menampilkan maksimal 5 order terbaru.\n• Strategi dan guard order tidak berubah.",
+    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.38/EDRA-Trader.apk",
+    "sha256": "523bbeb029ac460d6d9adb4e17f22538158f18d3c9bdf6530e4297da3e346d7a",
+    "versionCode": 49,
+    "versionName": "2.38"
 }
