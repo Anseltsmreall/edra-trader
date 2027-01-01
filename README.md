@@ -34,9 +34,12 @@ Versi terbaru tersedia di halaman Releases.
 
 Bukan nasihat keuangan. Trading dan prediction market berisiko kehilangan modal. Hasil backtest dan paper trading tidak menjamin hasil live. Lakukan riset sendiri (DYOR) dan tanggung risiko keputusan Anda.
 
-## Versi 2.39
+## Versi 2.40
 
-• Kartu sinyal mengikuti status fill Binance.
-• Fill gagal tampil TIDAK TERPASANG.
-• Fill belum terverifikasi tampil DIPROSES.
-• Tanpa retry; strategi dan guard tidak berubah.
+• Mode Server VPS multi-user di Atur.
+• Request Kode: akun langsung aktif, Paper dulu.
+• IP VPS bisa disalin untuk whitelist Binance.
+• API dari HP dikirim terenkripsi ke server.
+• Satu eksekutor: VPS atau HP, tanpa dobel.
+• Notifikasi order server: terpasang, gagal, diproses, dan settle.
+• Status server sinkron realtime di aplikasi.

@@ -1,8 +1,8 @@
 {
-    "apkSizeBytes": 250935,
-    "changelog": "• Kartu sinyal mengikuti status fill Binance.\n• Fill gagal tampil TIDAK TERPASANG.\n• Fill belum terverifikasi tampil DIPROSES.\n• Tanpa retry; strategi dan guard tidak berubah.",
-    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.39/EDRA-Trader.apk",
-    "sha256": "c32766324fd07873870775973ac81bd76f33e433c939c2f1f54a633ba9fbf682",
-    "versionCode": 50,
-    "versionName": "2.39"
+    "apkSizeBytes": 267319,
+    "changelog": "• Mode Server VPS multi-user di Atur.\n• Request Kode: akun langsung aktif, Paper dulu.\n• IP VPS bisa disalin untuk whitelist Binance.\n• API dari HP dikirim terenkripsi ke server.\n• Satu eksekutor: VPS atau HP, tanpa dobel.\n• Notifikasi order server: terpasang, gagal, diproses, dan settle.\n• Status server sinkron realtime di aplikasi.",
+    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.40/EDRA-Trader.apk",
+    "sha256": "5c7fa63d09868f4bd9459456d2cca1fc1bca18c5fb1c99495199dab38cf656e3",
+    "versionCode": 51,
+    "versionName": "2.40"
 }
