@@ -1,8 +1,8 @@
 {
     "apkSizeBytes": 271415,
-    "changelog": "• Versi server tampil di Mode Server.\n• Cooldown mengikuti eksekutor aktif: server atau HP.\n• Riwayat Order Binance refresh otomatis.\n• Strategi dan guard trade tidak berubah.",
-    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.42/EDRA-Trader.apk",
-    "sha256": "b9003414fa03cffc1caedb6a5551883c0af8eebd09e76f21ec23c4a488199e14",
-    "versionCode": 53,
-    "versionName": "2.42"
+    "changelog": "• Saldo Mode Server diperbarui sesudah trade dan settle.\n• PnL live Beranda memasukkan trade server terbaru.\n• Saldo basi dilabeli jujur, bukan realtime.\n• Strategi dan guard trade tidak berubah.",
+    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.43/EDRA-Trader.apk",
+    "sha256": "9208dce42057101de8f8435a6acaee94c5a4024d833d0b3a0f3878326cad1cec",
+    "versionCode": 54,
+    "versionName": "2.43"
 }

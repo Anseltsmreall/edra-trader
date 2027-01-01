@@ -34,9 +34,9 @@ Versi terbaru tersedia di halaman Releases.
 
 Bukan nasihat keuangan. Trading dan prediction market berisiko kehilangan modal. Hasil backtest dan paper trading tidak menjamin hasil live. Lakukan riset sendiri (DYOR) dan tanggung risiko keputusan Anda.
 
-## Versi 2.42
+## Versi 2.43
 
-• Versi server tampil di Mode Server.
-• Cooldown mengikuti eksekutor aktif: server atau HP.
-• Riwayat Order Binance refresh otomatis.
+• Saldo Mode Server diperbarui sesudah trade dan settle.
+• PnL live Beranda memasukkan trade server terbaru.
+• Saldo basi dilabeli jujur, bukan realtime.
 • Strategi dan guard trade tidak berubah.
