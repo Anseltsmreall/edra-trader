@@ -34,12 +34,10 @@ Versi terbaru tersedia di halaman Releases.
 
 Bukan nasihat keuangan. Trading dan prediction market berisiko kehilangan modal. Hasil backtest dan paper trading tidak menjamin hasil live. Lakukan riset sendiri (DYOR) dan tanggung risiko keputusan Anda.
 
-## Versi 2.40
+## Versi 2.41
 
-• Mode Server VPS multi-user di Atur.
-• Request Kode: akun langsung aktif, Paper dulu.
-• IP VPS bisa disalin untuk whitelist Binance.
-• API dari HP dikirim terenkripsi ke server.
-• Satu eksekutor: VPS atau HP, tanpa dobel.
-• Notifikasi order server: terpasang, gagal, diproses, dan settle.
-• Status server sinkron realtime di aplikasi.
+• Cutoff share live maksimal 0,54.
+• Quote di atas cutoff tampil TIDAK TERPASANG.
+• Trade gagal tidak pending atau settle.
+• Order server lebih cepat, tanpa retry.
+• Istilah margin untuk size, trade untuk transaksi.

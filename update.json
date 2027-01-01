@@ -1,8 +1,8 @@
 {
-    "apkSizeBytes": 267319,
-    "changelog": "• Mode Server VPS multi-user di Atur.\n• Request Kode: akun langsung aktif, Paper dulu.\n• IP VPS bisa disalin untuk whitelist Binance.\n• API dari HP dikirim terenkripsi ke server.\n• Satu eksekutor: VPS atau HP, tanpa dobel.\n• Notifikasi order server: terpasang, gagal, diproses, dan settle.\n• Status server sinkron realtime di aplikasi.",
-    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.40/EDRA-Trader.apk",
-    "sha256": "5c7fa63d09868f4bd9459456d2cca1fc1bca18c5fb1c99495199dab38cf656e3",
-    "versionCode": 51,
-    "versionName": "2.40"
+    "apkSizeBytes": 271415,
+    "changelog": "• Cutoff share live maksimal 0,54.\n• Quote di atas cutoff tampil TIDAK TERPASANG.\n• Trade gagal tidak pending atau settle.\n• Order server lebih cepat, tanpa retry.\n• Istilah margin untuk size, trade untuk transaksi.",
+    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.41/EDRA-Trader.apk",
+    "sha256": "001c4687f76213e3356745bf328effbea42dd2ba5c0b1675684b73855382692e",
+    "versionCode": 52,
+    "versionName": "2.41"
 }
