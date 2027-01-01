@@ -1,8 +1,8 @@
 {
     "apkSizeBytes": 271415,
-    "changelog": "• Cutoff share live maksimal 0,54.\n• Quote di atas cutoff tampil TIDAK TERPASANG.\n• Trade gagal tidak pending atau settle.\n• Order server lebih cepat, tanpa retry.\n• Istilah margin untuk size, trade untuk transaksi.",
-    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.41/EDRA-Trader.apk",
-    "sha256": "001c4687f76213e3356745bf328effbea42dd2ba5c0b1675684b73855382692e",
-    "versionCode": 52,
-    "versionName": "2.41"
+    "changelog": "• Versi server tampil di Mode Server.\n• Cooldown mengikuti eksekutor aktif: server atau HP.\n• Riwayat Order Binance refresh otomatis.\n• Strategi dan guard trade tidak berubah.",
+    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.42/EDRA-Trader.apk",
+    "sha256": "b9003414fa03cffc1caedb6a5551883c0af8eebd09e76f21ec23c4a488199e14",
+    "versionCode": 53,
+    "versionName": "2.42"
 }
