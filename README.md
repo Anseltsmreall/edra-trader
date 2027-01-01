@@ -34,6 +34,12 @@ Versi terbaru tersedia di halaman Releases.
 
 Bukan nasihat keuangan. Trading dan prediction market berisiko kehilangan modal. Hasil backtest dan paper trading tidak menjamin hasil live. Lakukan riset sendiri (DYOR) dan tanggung risiko keputusan Anda.
 
+## Versi 2.46
+
+• Quote terblokir menampilkan harga asli vs cutoff.
+• Jalur quote Mode Server lebih cepat.
+• Cutoff 0,54 dan guard trade tidak berubah.
+
 ## Versi 2.45
 
 • Riwayat tampil 5 per halaman dengan tombol Sebelumnya/Berikutnya.
