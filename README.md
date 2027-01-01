@@ -34,9 +34,9 @@ Versi terbaru tersedia di halaman Releases.
 
 Bukan nasihat keuangan. Trading dan prediction market berisiko kehilangan modal. Hasil backtest dan paper trading tidak menjamin hasil live. Lakukan riset sendiri (DYOR) dan tanggung risiko keputusan Anda.
 
-## Versi 2.43
+## Versi 2.44
 
-• Saldo Mode Server diperbarui sesudah trade dan settle.
-• PnL live Beranda memasukkan trade server terbaru.
-• Saldo basi dilabeli jujur, bukan realtime.
+• Trade live Mode Server masuk Kalender PnL.
+• Riwayat Live menggabungkan trade server tanpa dobel.
+• Trade gagal/belum terverifikasi tidak dihitung PnL.
 • Strategi dan guard trade tidak berubah.
