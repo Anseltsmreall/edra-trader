@@ -1,8 +1,8 @@
 {
-    "apkSizeBytes": 275511,
-    "changelog": "• Trade live Mode Server masuk Kalender PnL.\n• Riwayat Live menggabungkan trade server tanpa dobel.\n• Trade gagal/belum terverifikasi tidak dihitung PnL.\n• Strategi dan guard trade tidak berubah.",
-    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.44/EDRA-Trader.apk",
-    "sha256": "7fbe963dd7aa197e232639d27650c23686a62f5b5cdc3835b411a49b4d312f4d",
-    "versionCode": 55,
-    "versionName": "2.44"
+    "apkSizeBytes": 279607,
+    "changelog": "• Riwayat tampil 5 per halaman dengan tombol Sebelumnya/Berikutnya.\n• Kartu Mode Server dirapikan: Status, Akun & API, dan Trade Terakhir.\n• Aksi Live Server, Salin IP VPS, dan Tes Koneksi lebih jelas.\n• Strategi dan guard trade tidak berubah.",
+    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.45/EDRA-Trader.apk",
+    "sha256": "d85406357742ea20b082ad5093ddb6b4544d7c3f4e3ec220fcadef8077ffca9a",
+    "versionCode": 56,
+    "versionName": "2.45"
 }
