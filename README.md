@@ -34,9 +34,15 @@ Versi terbaru tersedia di halaman Releases.
 
 Bukan nasihat keuangan. Trading dan prediction market berisiko kehilangan modal. Hasil backtest dan paper trading tidak menjamin hasil live. Lakukan riset sendiri (DYOR) dan tanggung risiko keputusan Anda.
 
+## Versi 2.47
+
+• Status quote di atas cutoff tampil INVALID.
+• Riwayat, kartu sinyal, Mode Server, dan notifikasi memakai teks invalid.
+• Cutoff 0,54, strategi, cooldown, dan guard tidak berubah.
+
 ## Versi 2.46
 
-• Quote terblokir menampilkan harga asli vs cutoff.
+• Quote invalid menampilkan harga asli vs cutoff.
 • Jalur quote Mode Server lebih cepat.
 • Cutoff 0,54 dan guard trade tidak berubah.
 

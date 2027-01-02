@@ -1,8 +1,8 @@
 {
     "apkSizeBytes": 279607,
-    "changelog": "• Quote terblokir menampilkan harga asli vs cutoff.\n• Jalur quote Mode Server lebih cepat.\n• Cutoff 0,54 dan guard trade tidak berubah.",
-    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.46/EDRA-Trader.apk",
-    "sha256": "d609b9d4b65389f03a81358e27d3252ceebbd7aa50dfc39b911e3701625d5760",
-    "versionCode": 57,
-    "versionName": "2.46"
+    "changelog": "• Status quote di atas cutoff tampil INVALID.\n• Riwayat, kartu sinyal, Mode Server, dan notifikasi memakai teks invalid.\n• Cutoff 0,54, strategi, cooldown, dan guard tidak berubah.",
+    "downloadUrl": "https://github.com/Anseltsmreall/edra-trader/releases/download/v2.47/EDRA-Trader.apk",
+    "sha256": "e899cb0dd1e319e3306755ced1714aaa4d53a01ad9419e1ca0d3bc16fd7cd930",
+    "versionCode": 58,
+    "versionName": "2.47"
 }
